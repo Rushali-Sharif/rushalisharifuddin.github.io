@@ -104,29 +104,42 @@
     <div class="card card-outer">
       <div class="card-inner">
         <p class="body-text">
-          I am interested in building visual intelligence systems that do more than recognize objects — systems
-          that actively construct their own understanding of the world. I call this direction Autopoietic Visual
-          Intelligence: visual models that can integrate signals from multiple modalities (vision, depth, motion,
-          language, sound), build internal memory of experience, and continuously refine what they consider
-          meaningful without relying on fixed human ontologies or dense human supervision.
+          I am interested in building vision systems that do more than recognize objects: systems that actively
+          construct their own understanding of the world. I call this direction
+          <strong>self-constructive perception</strong>. Such a system uses vision to ground what it infers, draws on
+          whichever modalities are available, remembers and recalls what it has experienced, and revises its own
+          beliefs, all without depending on a fixed, human-defined ontology.
         </p>
         <p class="body-text">
-          The goal is to move from passive perception (“this matches a known label”) to self-evolving interpretation
-          (“this is a structure I have discovered, tracked, and assigned significance to”). A key motivation is that
-          in many real environments — underwater, clinical, field robotics, low-resource regions — we simply do not
-          have clean labels, stable lighting, or abundant compute.
+          Most vision models today are accurate only when deployment resembles training. They become brittle when the
+          data shifts or a sensing modality is missing. They are also passive: once trained, they do not adapt to what
+          they encounter, form new concepts from it, or keep it for later use. These gaps matter most in clinical,
+          underwater, and other low-resource settings, where labels, sensors, and compute are scarce.
         </p>
+        <p class="body-text">My research is organized around four questions:</p>
+        <ul class="bullet-list" style="margin-bottom: var(--space-sm)">
+          <li>
+            <strong>Shared representation.</strong> Evidence suggests that models trained on different data and
+            modalities converge toward similar representations (the Platonic Representation Hypothesis). Can that shared
+            structure anchor perception and help infer what a missing modality would have contributed?
+          </li>
+          <li>
+            <strong>Memory.</strong> What should a system keep from its experience, and how can recalling past episodes
+            help it interpret a new, ambiguous one?
+          </li>
+          <li>
+            <strong>Concept formation.</strong> Can a system discover concepts from unlabeled streams, and let them
+            form, merge, divide, and fall out of use as evidence accumulates?
+          </li>
+          <li>
+            <strong>Belief revision.</strong> Can imagining alternatives to what it sees help a system catch and correct
+            its own mistakes, or hold back when it is unsure?
+          </li>
+        </ul>
         <p class="body-text">
-          Instead of depending on large annotated datasets, these systems must learn from weak cues, temporal
-          continuity, cross-modal agreement, and self-generated hypotheses. This involves enabling models to adapt
-          in open, shifting conditions with minimal supervision; giving them structured memory so they can revisit
-          and reinterpret past experience; letting them imagine counterfactuals to test their own beliefs; and
-          pushing them to explain and reuse their internally formed concepts.
-        </p>
-        <p class="body-text">
-          Ultimately, this asks whether an artificial visual system can develop its own semantics, its own
-          priorities, and its own way of seeing — and whether that kind of self-constructed perception is the path
-          to reliable, controllable AI that works where labels, power, and infrastructure are scarce.
+          I plan to study these questions first in clinical settings, where some tests or imaging may be unavailable,
+          and then extend the work to environmental monitoring and field robotics. The goal is perception that stays
+          reliable and keeps learning in places where complete data and labels cannot be taken for granted.
         </p>
       </div>
     </div>
