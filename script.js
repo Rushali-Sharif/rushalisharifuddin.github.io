@@ -1,6 +1,8 @@
-function toggleMenu() {
-  const menu = document.querySelector(".menu-links");
-  const icon = document.querySelector(".hamburger-icon");
-  menu.classList.toggle("open");
-  icon.classList.toggle("open");
-}
+const toggle = document.getElementById("hamburger-toggle");
+const menu = document.getElementById("mobile-menu");
+
+toggle.addEventListener("click", () => menu.classList.toggle("show"));
+
+menu.querySelectorAll("a").forEach((link) =>
+  link.addEventListener("click", () => menu.classList.remove("show"))
+);
